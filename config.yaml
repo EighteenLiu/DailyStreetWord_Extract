@@ -1,0 +1,19 @@
+input_dir: ./input
+template_path: ./template/点位提取汇总_模板.xlsx
+output_dir: ./output
+sheet_name: Sheet1
+default_street: ""
+recursive: false
+sort:
+  - street
+  - first_check_date
+  - point_name
+problem:
+  no_problem_text: "无问题"
+  prefer_summary_field: true
+libreoffice:
+  soffice_path: "soffice"
+  timeout_seconds: 60
+doc:
+  mode: auto
+  cache_dir: ./cache/docx
